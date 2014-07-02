@@ -8,7 +8,9 @@ Vừa học ở trường - vừa học ở mStudy, gom góp thông tin, cố g�
 Soạn tin: DK Mã gửi 9091 hoặc xâm nhập  m.mstudy.vn miễn phí 7 ngày trước nhất   sử dụng và sau đó 2000đ/ngày.
 
 Đối với các bạn sinh viên có sim Viettel hay Vina, có thể tham gia dịch vụ:
+
 - [cty làm sim sinh viên viettel](http://simdepcuaban.com/news-191-Sim-sinh-vien-viettel-098-10-so-toan-quoc-gia-re.html).
+
 - [dai ly lam sim sinh vien vina](http://www.simdepcuaban.com/news-179-Sim-sinh-vien-vinaphone-sim-dep,-gia-re-bat-ngo.html)
 
 Do Công ty trí Đứcthực hiện nhằm chuyển đổi gói cước sinh viên, tham gia các chương trình tương đương của 2 nhà mạng trên.
