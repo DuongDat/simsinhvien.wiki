@@ -1,0 +1,1 @@
+Mình còn lắp đặt ở các tỉnh khác: hcm, bình dương, long an
