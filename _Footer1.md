@@ -1,0 +1,1 @@
+Sắp tới mình sẽ cập nhật thêm thông tin mới về đợt khuyến mãi này!
