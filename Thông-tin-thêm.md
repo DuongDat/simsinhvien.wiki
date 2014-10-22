@@ -1,0 +1,1 @@
+Các thông tin khác nếu có mọi người có thể viết lại mình sẽ xem xét
