@@ -1,0 +1,1 @@
+Hiện tai giá thiết bị của bên mình là rẻ nhất rồi
