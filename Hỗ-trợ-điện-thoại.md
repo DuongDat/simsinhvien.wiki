@@ -1,0 +1,1 @@
+Hiện tại thì bên mình đã mở server riêng cho kết nối bằng điện thoại: m.giamsatvitri.com
