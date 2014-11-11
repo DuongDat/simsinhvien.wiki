@@ -1,0 +1,42 @@
+<p style="margin-bottom: 20px; color: rgb(0, 0, 0); font-stretch: normal; font-size: 13px; line-height: 19px; font-family: Georgia, 'Times New Roman', 'Bitstream Charter', Times, serif; margin-top: 0px;">
+	<span data-mce-style="font-size: 12pt; font-family: 'times new roman', times;" style="FONT-SIZE: 12pt; FONT-FAMILY: 'times new roman', times">L&agrave;m g&igrave; khi mất xe&nbsp;với gps v&agrave; laptop<br />
+	<br />
+	Trước kia, việc chống mất trộm cho phương tiện m&aacute;y lu&ocirc;n l&agrave; điều được quan t&acirc;m nhiều nhất ở cộng&nbsp;đồng. Vấn nạn mất cắp cắp xảy ra tr&agrave;n lan v&agrave; kẻ mất trộm ng&agrave;y c&agrave;ng khủng khiếp l&agrave;m cho&nbsp;số &iacute;t nh&agrave; nhứt nhối. Nhưng c&ugrave;ng &nbsp;<a data-mce-="" href="http://h2t.vn/dinh-vi-xe-may" style="cursor: pointer; font-size: 12px; font-weight: bold; color: rgb(222, 24, 24);" target="_blank" title="thiết bị định vị xe máy">gan thiet bi dinh vi cho xe may</a>&nbsp;gps v&agrave; điện thoại th&igrave; mọi chuyện kh&oacute;a chống mất cắp đ&atilde; kh&ocirc;ng c&ograve;n l&agrave; điều c&acirc;u hỏi nữa.</span></p>
+<div class="mceTemp" style="color: rgb(0, 0, 0); font-stretch: normal; font-size: 13px; line-height: 19px; font-family: Georgia, 'Times New Roman', 'Bitstream Charter', Times, serif;">
+	<dl class="wp-caption alignnone" data-mce-style="width: 638px;" style="BORDER-TOP: rgb(221,221,221) 1px solid; BORDER-RIGHT: rgb(221,221,221) 1px solid; BORDER-BOTTOM: rgb(221,221,221) 1px solid; TEXT-ALIGN: center; PADDING-TOP: 4px; MARGIN: 10px 0px; BORDER-LEFT: rgb(221,221,221) 1px solid; WIDTH: 638px; BACKGROUND-COLOR: rgb(243,243,243); -webkit-user-drag: none">
+		<dt class="wp-caption-dt" style="-webkit-user-drag: none">
+			<span data-mce-style="font-size: 12pt; font-family: 'times new roman', times;" style="FONT-SIZE: 12pt; FONT-FAMILY: 'times new roman', times; -webkit-user-drag: none"><img alt="Hình ảnh thiết bị định vị TG02" data-mce-="" height="521" src="http://h2t.vn/image/data/san%20pham/1-2-1.png" style="BORDER-TOP: 0px; BORDER-RIGHT: 0px; BORDER-BOTTOM: 0px; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; MARGIN: 0px; BORDER-LEFT: 0px; PADDING-RIGHT: 0px; -webkit-user-drag: none" width="628" /></span></dt>
+		<dd class="wp-caption-dd" style="FONT-SIZE: 11px; PADDING-BOTTOM: 5px; PADDING-TOP: 0px; PADDING-LEFT: 4px; MARGIN: 0px; LINE-HEIGHT: 17px; PADDING-RIGHT: 4px; -webkit-user-drag: none">
+			<span data-mce-style="font-size: 12pt; font-family: 'times new roman', times;" style="FONT-SIZE: 12pt; FONT-FAMILY: 'times new roman', times; -webkit-user-drag: none">H&igrave;nh ảnh loại định vị TG02</span></dd>
+	</dl>
+</div>
+<p style="margin-bottom: 20px; color: rgb(0, 0, 0); font-stretch: normal; font-size: 13px; line-height: 19px; font-family: Georgia, 'Times New Roman', 'Bitstream Charter', Times, serif; margin-top: 0px;">
+	<span data-mce-style="font-size: 12pt; font-family: 'times new roman', times;" style="FONT-SIZE: 12pt; FONT-FAMILY: 'times new roman', times">Số &iacute;t t&iacute;nh năng định vị người d&ugrave;ng sẽ mua khi mua :</span></p>
+<ul style="color: rgb(0, 0, 0); font-stretch: normal; font-size: 13px; line-height: 19px; font-family: Georgia, 'Times New Roman', 'Bitstream Charter', Times, serif;">
+	<li>
+		<span data-mce-style="font-size: 12pt; font-family: 'times new roman', times;" style="FONT-SIZE: 12pt; FONT-FAMILY: 'times new roman', times">Với sự triển khai của hệ thống định vị to&agrave;n cầu anh em sẽ ho&agrave;n to&agrave;n y&ecirc;n t&acirc;m.</span></li>
+	<li>
+		<span data-mce-style="font-size: 12pt; font-family: 'times new roman', times;" style="FONT-SIZE: 12pt; FONT-FAMILY: 'times new roman', times">Mọi h&agrave;nh vi của xe đều được&nbsp;giữ lại th&ocirc;ng qua vệ tinh GPS&nbsp;<a data-mce-="" href="http://h2t.vn/" style="cursor: pointer; font-size: 12px; font-weight: bold; color: rgb(222, 24, 24);" target="_blank" title="định vị toàn cầu">thiet bi dinh vi gia re</a>.</span></li>
+	<li>
+		<span data-mce-style="font-size: 12pt; font-family: 'times new roman', times;" style="FONT-SIZE: 12pt; FONT-FAMILY: 'times new roman', times">Hệ thống sẽ gi&aacute;m s&aacute;t phương tiện của bạn khi mọi người chẳng Ở gần.</span></li>
+	<li>
+		<span data-mce-style="font-size: 12pt; font-family: 'times new roman', times;" style="FONT-SIZE: 12pt; FONT-FAMILY: 'times new roman', times">Bạn c&oacute; thể gi&aacute;m s&aacute;t xe của m&igrave;nh d&ugrave;&nbsp;đang&nbsp;trong bất cứ nơi n&agrave;o tr&ecirc;n tr&aacute;i đất.</span></li>
+</ul>
+<p style="margin-bottom: 20px; color: rgb(0, 0, 0); font-stretch: normal; font-size: 13px; line-height: 19px; font-family: Georgia, 'Times New Roman', 'Bitstream Charter', Times, serif; margin-top: 0px;">
+	<span data-mce-style="font-size: 12pt; font-family: 'times new roman', times;" style="FONT-SIZE: 12pt; FONT-FAMILY: 'times new roman', times">L&yacute; do c&oacute; những ứng dụng tr&ecirc;n:</span></p>
+<ul style="color: rgb(0, 0, 0); font-stretch: normal; font-size: 13px; line-height: 19px; font-family: Georgia, 'Times New Roman', 'Bitstream Charter', Times, serif;">
+	<li>
+		<span data-mce-style="font-size: 12pt; font-family: 'times new roman', times;" style="FONT-SIZE: 12pt; FONT-FAMILY: 'times new roman', times">Khi kh&aacute;ch h&agrave;ng cảm gi&aacute;c đang để phương tiện trong vị tr&iacute; thiếu an to&agrave;n, th&igrave; mở ứng dụng chống mất cắp . V&agrave; khi đ&oacute;, d&ugrave; kẻ n&agrave;o c&oacute; h&agrave;nh động&nbsp;xe dịch xe đều bị thiết bị gọi điện v&agrave; sms về điện thoại của bạn đ&atilde; được thiết lập sẵn trước để anh em c&oacute; thể khắc phục. Với vậy l&agrave; phương tiện sẽ bị ngắt nguồn v&agrave; chả thể khởi động được.</span></li>
+	<li>
+		<span data-mce-style="font-size: 12pt; font-family: 'times new roman', times;" style="FONT-SIZE: 12pt; FONT-FAMILY: 'times new roman', times">Song song l&agrave; t&igrave;nh trạng định vị hốc gi&uacute;p kh&aacute;ch h&agrave;ng t&igrave;m lại xe của t&ocirc;i Ở thời gian ngắn.</span></li>
+</ul>
+<p style="margin-bottom: 20px; color: rgb(0, 0, 0); font-stretch: normal; font-size: 13px; line-height: 19px; font-family: Georgia, 'Times New Roman', 'Bitstream Charter', Times, serif; margin-top: 0px;">
+	<span data-mce-style="font-size: 12pt; font-family: 'times new roman', times;" style="FONT-SIZE: 12pt; FONT-FAMILY: 'times new roman', times">C&aacute;c khả năng tr&ecirc;n cũng được ph&aacute;t triển tr&ecirc;n&nbsp;<a data-mce-="" href="http://h2t.vn/dinh-vi-oto" style="cursor: pointer; font-size: 12px; font-weight: bold; color: rgb(222, 24, 24);" target="_blank" title="định vị cho ô tô">lap dinh vi cho xe o to</a>.</span></p>
+<p style="margin-bottom: 20px; color: rgb(0, 0, 0); font-stretch: normal; font-size: 13px; line-height: 19px; font-family: Georgia, 'Times New Roman', 'Bitstream Charter', Times, serif; margin-top: 0px;">
+	<span data-mce-style="font-size: 12pt; font-family: 'times new roman', times;" style="FONT-SIZE: 12pt; FONT-FAMILY: 'times new roman', times">Qu&yacute; kh&aacute;ch tới trực tiệp Tr&iacute; Đức telecom hoặc ch&uacute;ng t&ocirc;i tới tận&nbsp;nơi lắp đặt miễn gi&aacute; mua cho c&aacute;c kh&aacute;ch h&agrave;ng ở nội th&agrave;nh HCM.</span></p>
+<p style="margin-bottom: 20px; color: rgb(0, 0, 0); font-stretch: normal; font-size: 13px; line-height: 19px; font-family: Georgia, 'Times New Roman', 'Bitstream Charter', Times, serif; margin-top: 0px;">
+	<span data-mce-style="font-size: 12pt; font-family: 'times new roman', times;" style="FONT-SIZE: 12pt; FONT-FAMILY: 'times new roman', times">Địa chỉ nhắn :</span></p>
+<p style="margin-bottom: 20px; color: rgb(0, 0, 0); font-stretch: normal; font-size: 13px; line-height: 19px; font-family: Georgia, 'Times New Roman', 'Bitstream Charter', Times, serif; margin-top: 0px;">
+	<span data-mce-style="font-size: 12pt; font-family: 'times new roman', times;" style="FONT-SIZE: 12pt; FONT-FAMILY: 'times new roman', times">Địa chỉ :&nbsp;1104/6/18 Tỉnh Lộ 10, P.T&acirc;n Tạo, Q.B&igrave;nh T&acirc;n, TP.Hồ Ch&iacute; Minh</span></p>
+<p style="margin-bottom: 20px; color: rgb(0, 0, 0); font-stretch: normal; font-size: 13px; line-height: 19px; font-family: Georgia, 'Times New Roman', 'Bitstream Charter', Times, serif; margin-top: 0px;">
+	<span data-mce-style="font-size: 12pt; font-family: 'times new roman', times;" style="FONT-SIZE: 12pt; FONT-FAMILY: 'times new roman', times">Điện thoại :<strong>&nbsp;(08) 6680.3333 -&nbsp;0969.636.888</strong></span></p>
